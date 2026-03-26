@@ -1,3 +1,9 @@
+import org.junit.jupiter.api.Test;
+import org.junit.jupiter.api.DisplayName;
+import static org.junit.jupiter.api.Assertions.assertEquals;
+
+
+
 public class SimpleCalculatorTest {
     @Test
     @DisplayName("Testing add 0 + 0")
@@ -33,7 +39,7 @@ public class SimpleCalculatorTest {
     }
 
     @Test
-    @DisplayName("Testing add 0 + 0")
+    @DisplayName("Testing add 5 + 3")
     public void testAdd5And3() {
         int first = 5;
         int second = 3;
@@ -77,7 +83,7 @@ public class SimpleCalculatorTest {
     }
 
     @Test
-    @DisplayName("Testing sub 0 - 0")
+    @DisplayName("Testing sub 5 - 3")
     public void testSub5and3() {
         int first = 5;
         int second = 3;
